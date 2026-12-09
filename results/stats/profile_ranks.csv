@@ -1,0 +1,15 @@
+,"Train
+time","Infer.
+time","Train
+RAM","Infer.
+RAM","Model
+size","Train
+energy","Infer.
+energy","Macro
+F1",mean_rank
+LR,2,2,2,2,1,2,2,1,1.75
+KNN,1,5,1,4,6,1,5,5,3.5
+SVM,3,6,5,1,5,3,6,2,3.875
+DT,4,1,3,5,2,4,1,6,3.25
+RF,5,3,4,6,4,5,3,4,4.25
+HGB,6,4,6,3,3,6,4,3,4.375

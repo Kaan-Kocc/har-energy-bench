@@ -1,0 +1,41 @@
+{
+  "name": "UCI HAR (Human Activity Recognition Using Smartphones)",
+  "openml_id": 1478,
+  "uci_id": 240,
+  "n_train": 7352,
+  "n_test": 2947,
+  "n_features": 561,
+  "n_classes": 6,
+  "classes": [
+    "WALKING",
+    "WALKING_UPSTAIRS",
+    "WALKING_DOWNSTAIRS",
+    "SITTING",
+    "STANDING",
+    "LAYING"
+  ],
+  "train_class_counts": [
+    1226,
+    1073,
+    986,
+    1286,
+    1374,
+    1407
+  ],
+  "test_class_counts": [
+    496,
+    471,
+    420,
+    491,
+    532,
+    537
+  ],
+  "n_subjects_train": 21,
+  "n_subjects_test": 9,
+  "feature_range": [
+    -1.0,
+    1.0
+  ],
+  "train_matrix_MB": 31.46722412109375,
+  "fingerprint_sha256": "7d4d13d212f90fc802b3c16f0dd19d9e20a82fb3aa4f17bb0a58e262adbe3f94"
+}

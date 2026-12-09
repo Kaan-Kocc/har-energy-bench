@@ -1,0 +1,430 @@
+  RF   fit    1.044s  pred   0.0395s  E_fit    14.03J  dRAM     7.9MB  F1 0.9014
+  HGB  fit   14.545s  pred   0.2101s  E_fit   202.64J  dRAM    27.1MB  F1 0.9219
+  LR   fit    0.127s  pred   0.0030s  E_fit     1.75J  dRAM     1.5MB  F1 0.9303
+  SVM  fit    0.076s  pred   0.8625s  E_fit     1.07J  dRAM     6.9MB  F1 0.9204
+  DT   fit    0.301s  pred   0.0017s  E_fit     4.22J  dRAM     2.0MB  F1 0.7997
+  KNN  fit    0.001s  pred   0.1216s  E_fit     0.01J  dRAM     0.0MB  F1 0.8119
+[run] Intel(R) Xeon(R) Processor @ 2.10GHz | 2 logical CPUs | 7.84 GB RAM | Ubuntu 24.04.5 LTS | Python 3.13.18
+[run] warm-up block (not recorded)
+[run] block 1/60  exp=main n=7352 rep=0 threads=1  (elapsed 0.0 min)
+  SVM  fit    1.959s  pred   2.4923s  E_fit    27.28J  dRAM    36.0MB  F1 0.9515
+  DT   fit    4.711s  pred   0.0019s  E_fit    65.74J  dRAM    16.3MB  F1 0.8560
+  RF   fit   11.354s  pred   0.0416s  E_fit   158.43J  dRAM    24.4MB  F1 0.9216
+  KNN  fit    0.004s  pred   1.0690s  E_fit     0.06J  dRAM     0.4MB  F1 0.8766
+  HGB  fit   34.475s  pred   0.1453s  E_fit   480.43J  dRAM    78.7MB  F1 0.9309
+  LR   fit    1.574s  pred   0.0026s  E_fit    22.05J  dRAM     2.3MB  F1 0.9547
+[run] block 2/60  exp=main n=7352 rep=0 threads=all  (elapsed 1.2 min)
+  LR   fit    5.037s  pred   0.0022s  E_fit    88.93J  dRAM    21.6MB  F1 0.9543
+  KNN  fit    0.003s  pred   0.5507s  E_fit     0.04J  dRAM     0.4MB  F1 0.8766
+  RF   fit    5.761s  pred   0.0502s  E_fit   102.42J  dRAM    23.9MB  F1 0.9216
+  HGB  fit   18.922s  pred   0.1055s  E_fit   336.76J  dRAM    80.6MB  F1 0.9309
+  SVM  fit    2.023s  pred   2.5977s  E_fit    27.98J  dRAM    47.6MB  F1 0.9515
+  DT   fit    4.387s  pred   0.0019s  E_fit    61.19J  dRAM    16.3MB  F1 0.8560
+[run] block 3/60  exp=main n=7352 rep=1 threads=all  (elapsed 2.2 min)
+  KNN  fit    0.002s  pred   0.4747s  E_fit     0.03J  dRAM     4.7MB  F1 0.8766
+  LR   fit    4.849s  pred   0.0022s  E_fit    86.69J  dRAM    17.2MB  F1 0.9543
+  DT   fit    4.688s  pred   0.0017s  E_fit    65.27J  dRAM    16.2MB  F1 0.8609
+  HGB  fit   18.535s  pred   0.0866s  E_fit   330.69J  dRAM    80.8MB  F1 0.9309
+  SVM  fit    2.707s  pred   3.1021s  E_fit    37.90J  dRAM    43.3MB  F1 0.9515
+  RF   fit    5.883s  pred   0.0435s  E_fit   104.62J  dRAM    22.9MB  F1 0.9264
+[run] block 4/60  exp=main n=7352 rep=1 threads=1  (elapsed 3.1 min)
+  LR   fit    1.465s  pred   0.0027s  E_fit    20.55J  dRAM     6.6MB  F1 0.9547
+  HGB  fit   29.649s  pred   0.2032s  E_fit   413.16J  dRAM    80.1MB  F1 0.9309
+  DT   fit    4.371s  pred   0.0015s  E_fit    60.91J  dRAM    16.3MB  F1 0.8609
+  SVM  fit    1.769s  pred   2.3291s  E_fit    24.77J  dRAM    44.7MB  F1 0.9515
+  RF   fit   10.603s  pred   0.0365s  E_fit   148.16J  dRAM    22.8MB  F1 0.9264
+  KNN  fit    0.002s  pred   0.7462s  E_fit     0.03J  dRAM     0.4MB  F1 0.8766
+[run] block 5/60  exp=main n=7352 rep=2 threads=1  (elapsed 4.3 min)
+  HGB  fit   26.447s  pred   0.1477s  E_fit   368.97J  dRAM    84.1MB  F1 0.9309
+  DT   fit    4.266s  pred   0.0017s  E_fit    59.63J  dRAM    16.3MB  F1 0.8567
+  KNN  fit    0.003s  pred   0.7876s  E_fit     0.04J  dRAM     0.4MB  F1 0.8766
+  SVM  fit    1.807s  pred   2.5418s  E_fit    25.31J  dRAM    43.5MB  F1 0.9515
+  RF   fit   10.159s  pred   0.0353s  E_fit   141.27J  dRAM    22.9MB  F1 0.9261
+  LR   fit    1.295s  pred   0.0026s  E_fit    18.12J  dRAM     2.6MB  F1 0.9547
+[run] block 6/60  exp=main n=7352 rep=2 threads=all  (elapsed 5.4 min)
+  DT   fit    4.334s  pred   0.0020s  E_fit    60.51J  dRAM    20.8MB  F1 0.8567
+  SVM  fit    1.769s  pred   2.7597s  E_fit    24.71J  dRAM    31.6MB  F1 0.9515
+  KNN  fit    0.003s  pred   0.4037s  E_fit     0.04J  dRAM     0.4MB  F1 0.8766
+  RF   fit    4.895s  pred   0.0447s  E_fit    86.99J  dRAM    23.2MB  F1 0.9261
+  LR   fit    3.730s  pred   0.0022s  E_fit    67.49J  dRAM    18.8MB  F1 0.9543
+  HGB  fit   15.979s  pred   0.0575s  E_fit   284.17J  dRAM    78.9MB  F1 0.9309
+[run] block 7/60  exp=main n=7352 rep=3 threads=all  (elapsed 6.2 min)
+  RF   fit    5.162s  pred   0.0369s  E_fit    92.02J  dRAM    28.0MB  F1 0.9280
+  SVM  fit    1.670s  pred   2.0039s  E_fit    23.30J  dRAM    38.0MB  F1 0.9515
+  LR   fit    3.603s  pred   0.0020s  E_fit    64.47J  dRAM    18.3MB  F1 0.9543
+  HGB  fit   15.545s  pred   0.0963s  E_fit   276.52J  dRAM    79.3MB  F1 0.9309
+  DT   fit    4.177s  pred   0.0017s  E_fit    58.11J  dRAM    16.3MB  F1 0.8575
+  KNN  fit    0.002s  pred   0.4166s  E_fit     0.03J  dRAM     0.4MB  F1 0.8766
+[run] block 8/60  exp=main n=7352 rep=3 threads=1  (elapsed 7.0 min)
+  DT   fit    4.303s  pred   0.0019s  E_fit    60.04J  dRAM    20.7MB  F1 0.8575
+  RF   fit    9.877s  pred   0.0423s  E_fit   137.84J  dRAM    23.0MB  F1 0.9280
+  LR   fit    1.332s  pred   0.0027s  E_fit    18.57J  dRAM     2.4MB  F1 0.9547
+  HGB  fit   28.874s  pred   0.1587s  E_fit   402.21J  dRAM    79.6MB  F1 0.9309
+  SVM  fit    1.803s  pred   3.0768s  E_fit    25.21J  dRAM    49.4MB  F1 0.9515
+  KNN  fit    0.003s  pred   1.0473s  E_fit     0.04J  dRAM     0.4MB  F1 0.8766
+[run] block 9/60  exp=main n=7352 rep=4 threads=1  (elapsed 8.1 min)
+  RF   fit   10.963s  pred   0.0514s  E_fit   153.22J  dRAM    27.7MB  F1 0.9278
+  KNN  fit    0.003s  pred   1.0697s  E_fit     0.04J  dRAM     0.4MB  F1 0.8766
+  SVM  fit    1.871s  pred   2.2358s  E_fit    26.06J  dRAM    49.5MB  F1 0.9515
+  LR   fit    1.330s  pred   0.0029s  E_fit    18.61J  dRAM     2.2MB  F1 0.9547
+  HGB  fit   29.536s  pred   0.1318s  E_fit   411.71J  dRAM    78.7MB  F1 0.9309
+  DT   fit    4.702s  pred   0.0015s  E_fit    65.40J  dRAM    16.3MB  F1 0.8587
+[run] block 10/60  exp=main n=7352 rep=4 threads=all  (elapsed 9.2 min)
+  HGB  fit   17.245s  pred   0.0984s  E_fit   307.65J  dRAM    84.5MB  F1 0.9309
+  DT   fit    4.486s  pred   0.0016s  E_fit    62.68J  dRAM    16.3MB  F1 0.8587
+  LR   fit    3.541s  pred   0.0021s  E_fit    63.79J  dRAM    19.1MB  F1 0.9543
+  RF   fit    5.081s  pred   0.0369s  E_fit    90.61J  dRAM    23.9MB  F1 0.9278
+  KNN  fit    0.002s  pred   0.4594s  E_fit     0.03J  dRAM     0.4MB  F1 0.8766
+  SVM  fit    1.708s  pred   1.8919s  E_fit    23.92J  dRAM    44.3MB  F1 0.9515
+[run] block 11/60  exp=main n=7352 rep=5 threads=all  (elapsed 10.1 min)
+  SVM  fit    1.685s  pred   2.0568s  E_fit    23.63J  dRAM    36.2MB  F1 0.9515
+  DT   fit    3.843s  pred   0.0018s  E_fit    53.75J  dRAM    16.2MB  F1 0.8524
+  RF   fit    4.795s  pred   0.0395s  E_fit    85.70J  dRAM    23.3MB  F1 0.9207
+  KNN  fit    0.002s  pred   0.3905s  E_fit     0.03J  dRAM     2.3MB  F1 0.8766
+  LR   fit    4.010s  pred   0.0019s  E_fit    71.58J  dRAM    19.3MB  F1 0.9543
+  HGB  fit   14.974s  pred   0.0559s  E_fit   267.29J  dRAM    79.1MB  F1 0.9309
+[run] block 12/60  exp=main n=7352 rep=5 threads=1  (elapsed 10.9 min)
+  DT   fit    4.040s  pred   0.0015s  E_fit    55.87J  dRAM    20.7MB  F1 0.8524
+  KNN  fit    0.002s  pred   0.7367s  E_fit     0.03J  dRAM     0.4MB  F1 0.8766
+  HGB  fit   24.928s  pred   0.1061s  E_fit   347.71J  dRAM    80.0MB  F1 0.9309
+  SVM  fit    1.691s  pred   2.0320s  E_fit    23.65J  dRAM    43.6MB  F1 0.9515
+  RF   fit    9.407s  pred   0.0421s  E_fit   131.27J  dRAM    24.3MB  F1 0.9207
+  LR   fit    1.490s  pred   0.0028s  E_fit    20.85J  dRAM     2.2MB  F1 0.9547
+[run] block 13/60  exp=main n=7352 rep=6 threads=1  (elapsed 11.9 min)
+  KNN  fit    0.002s  pred   0.7876s  E_fit     0.03J  dRAM     4.7MB  F1 0.8766
+  SVM  fit    1.781s  pred   2.0407s  E_fit    24.96J  dRAM    31.6MB  F1 0.9515
+  LR   fit    1.303s  pred   0.0028s  E_fit    18.25J  dRAM     2.3MB  F1 0.9547
+  HGB  fit   24.515s  pred   0.1121s  E_fit   342.35J  dRAM    80.0MB  F1 0.9309
+  RF   fit    9.316s  pred   0.0371s  E_fit   130.31J  dRAM    22.9MB  F1 0.9252
+  DT   fit    3.858s  pred   0.0015s  E_fit    53.88J  dRAM    16.3MB  F1 0.8586
+[run] block 14/60  exp=main n=7352 rep=6 threads=all  (elapsed 12.9 min)
+  KNN  fit    0.002s  pred   0.3983s  E_fit     0.03J  dRAM     4.6MB  F1 0.8766
+  HGB  fit   14.096s  pred   0.0526s  E_fit   251.67J  dRAM    80.9MB  F1 0.9309
+  SVM  fit    1.703s  pred   2.0366s  E_fit    23.85J  dRAM    43.3MB  F1 0.9515
+  RF   fit    4.767s  pred   0.0360s  E_fit    84.97J  dRAM    23.0MB  F1 0.9252
+  LR   fit    3.882s  pred   0.0018s  E_fit    69.68J  dRAM    18.8MB  F1 0.9543
+  DT   fit    3.811s  pred   0.0015s  E_fit    53.33J  dRAM    16.4MB  F1 0.8586
+[run] block 15/60  exp=main n=7352 rep=7 threads=all  (elapsed 13.6 min)
+  DT   fit    3.773s  pred   0.0015s  E_fit    52.81J  dRAM    20.7MB  F1 0.8564
+  KNN  fit    0.002s  pred   0.3789s  E_fit     0.03J  dRAM     0.4MB  F1 0.8766
+  RF   fit    4.690s  pred   0.0360s  E_fit    83.79J  dRAM    24.1MB  F1 0.9223
+  HGB  fit   13.290s  pred   0.0544s  E_fit   237.68J  dRAM    79.1MB  F1 0.9309
+  SVM  fit    1.698s  pred   1.8664s  E_fit    23.80J  dRAM    44.7MB  F1 0.9515
+  LR   fit    3.842s  pred   0.0019s  E_fit    68.94J  dRAM    19.1MB  F1 0.9543
+[run] block 16/60  exp=main n=7352 rep=7 threads=1  (elapsed 14.4 min)
+  LR   fit    1.300s  pred   0.0025s  E_fit    18.18J  dRAM     6.7MB  F1 0.9547
+  SVM  fit    1.687s  pred   1.8863s  E_fit    23.62J  dRAM    31.9MB  F1 0.9515
+  DT   fit    3.824s  pred   0.0015s  E_fit    53.49J  dRAM    16.3MB  F1 0.8564
+  HGB  fit   25.184s  pred   0.1080s  E_fit   351.52J  dRAM    80.0MB  F1 0.9309
+  KNN  fit    0.002s  pred   0.7500s  E_fit     0.03J  dRAM     0.4MB  F1 0.8766
+  RF   fit    9.071s  pred   0.0365s  E_fit   126.91J  dRAM    23.1MB  F1 0.9223
+[run] block 17/60  exp=main n=7352 rep=8 threads=1  (elapsed 15.4 min)
+  HGB  fit   23.359s  pred   0.1032s  E_fit   326.39J  dRAM    84.0MB  F1 0.9309
+  KNN  fit    0.002s  pred   0.7222s  E_fit     0.03J  dRAM     0.3MB  F1 0.8766
+  SVM  fit    1.681s  pred   2.0051s  E_fit    23.57J  dRAM    43.6MB  F1 0.9515
+  RF   fit    8.896s  pred   0.0356s  E_fit   124.44J  dRAM    23.5MB  F1 0.9273
+  DT   fit    3.748s  pred   0.0015s  E_fit    52.48J  dRAM    16.3MB  F1 0.8532
+  LR   fit    1.277s  pred   0.0025s  E_fit    17.90J  dRAM     4.1MB  F1 0.9547
+[run] block 18/60  exp=main n=7352 rep=8 threads=all  (elapsed 16.3 min)
+  RF   fit    4.568s  pred   0.0371s  E_fit    81.63J  dRAM    27.8MB  F1 0.9273
+  LR   fit    3.353s  pred   0.0019s  E_fit    60.17J  dRAM    19.2MB  F1 0.9543
+  DT   fit    3.819s  pred   0.0015s  E_fit    53.42J  dRAM    16.3MB  F1 0.8532
+  SVM  fit    1.695s  pred   2.1250s  E_fit    23.78J  dRAM    37.8MB  F1 0.9515
+  HGB  fit   13.316s  pred   0.0528s  E_fit   237.91J  dRAM    79.1MB  F1 0.9309
+  KNN  fit    0.002s  pred   0.3787s  E_fit     0.03J  dRAM     0.4MB  F1 0.8766
+[run] block 19/60  exp=main n=7352 rep=9 threads=all  (elapsed 17.1 min)
+  KNN  fit    0.002s  pred   0.3760s  E_fit     0.03J  dRAM     4.6MB  F1 0.8766
+  DT   fit    3.796s  pred   0.0015s  E_fit    53.10J  dRAM    16.2MB  F1 0.8572
+  SVM  fit    1.688s  pred   1.9998s  E_fit    23.63J  dRAM    43.7MB  F1 0.9515
+  HGB  fit   13.366s  pred   0.0537s  E_fit   238.92J  dRAM    80.3MB  F1 0.9309
+  LR   fit    3.450s  pred   0.0019s  E_fit    61.96J  dRAM    17.4MB  F1 0.9543
+  RF   fit    4.782s  pred   0.0360s  E_fit    85.27J  dRAM    23.6MB  F1 0.9268
+[run] block 20/60  exp=main n=7352 rep=9 threads=1  (elapsed 17.8 min)
+  DT   fit    3.928s  pred   0.0015s  E_fit    54.93J  dRAM    20.6MB  F1 0.8572
+  HGB  fit   24.037s  pred   0.1081s  E_fit   335.12J  dRAM    79.9MB  F1 0.9309
+  RF   fit   10.178s  pred   0.0373s  E_fit   142.27J  dRAM    22.5MB  F1 0.9268
+  LR   fit    1.290s  pred   0.0025s  E_fit    18.03J  dRAM     2.2MB  F1 0.9547
+  SVM  fit    1.751s  pred   1.9697s  E_fit    24.52J  dRAM    48.3MB  F1 0.9515
+  KNN  fit    0.002s  pred   0.7235s  E_fit     0.03J  dRAM     0.4MB  F1 0.8766
+[run] block 21/60  exp=scaling n=1838 rep=4 threads=1  (elapsed 18.8 min)
+  KNN  fit    0.001s  pred   0.2056s  E_fit     0.01J  dRAM     4.4MB  F1 0.8478
+  SVM  fit    0.211s  pred   1.1815s  E_fit     2.96J  dRAM    12.7MB  F1 0.9428
+  HGB  fit   14.170s  pred   0.1039s  E_fit   197.71J  dRAM    42.1MB  F1 0.9355
+  LR   fit    0.219s  pred   0.0025s  E_fit     3.07J  dRAM     1.6MB  F1 0.9326
+  DT   fit    0.651s  pred   0.0015s  E_fit     9.11J  dRAM     4.1MB  F1 0.8347
+  RF   fit    1.728s  pred   0.0304s  E_fit    24.19J  dRAM     6.6MB  F1 0.9129
+[run] block 22/60  exp=scaling n=1838 rep=2 threads=1  (elapsed 19.4 min)
+  LR   fit    0.224s  pred   0.0025s  E_fit     3.13J  dRAM     7.6MB  F1 0.9333
+  DT   fit    0.592s  pred   0.0017s  E_fit     8.31J  dRAM     4.2MB  F1 0.8121
+  KNN  fit    0.001s  pred   0.1877s  E_fit     0.01J  dRAM     2.1MB  F1 0.8525
+  RF   fit    1.657s  pred   0.0311s  E_fit    23.25J  dRAM     6.7MB  F1 0.9155
+  HGB  fit   14.038s  pred   0.1052s  E_fit   195.43J  dRAM    39.3MB  F1 0.9228
+  SVM  fit    0.205s  pred   0.8772s  E_fit     2.81J  dRAM     9.1MB  F1 0.9380
+[run] block 23/60  exp=scaling n=3676 rep=0 threads=1  (elapsed 20.0 min)
+  HGB  fit   17.309s  pred   0.1782s  E_fit   241.55J  dRAM    60.9MB  F1 0.9305
+  RF   fit    4.307s  pred   0.0341s  E_fit    60.22J  dRAM    12.6MB  F1 0.9180
+  DT   fit    1.434s  pred   0.0015s  E_fit    20.11J  dRAM     8.2MB  F1 0.8276
+  KNN  fit    0.001s  pred   0.3900s  E_fit     0.02J  dRAM     0.2MB  F1 0.8653
+  SVM  fit    0.647s  pred   1.3585s  E_fit     9.07J  dRAM    25.8MB  F1 0.9482
+  LR   fit    0.556s  pred   0.0025s  E_fit     7.76J  dRAM     2.0MB  F1 0.9470
+[run] block 24/60  exp=scaling n=5199 rep=1 threads=1  (elapsed 20.7 min)
+  DT   fit    3.024s  pred   0.0015s  E_fit    41.92J  dRAM    15.8MB  F1 0.8522
+  SVM  fit    1.034s  pred   1.6480s  E_fit    14.00J  dRAM    29.5MB  F1 0.9441
+  KNN  fit    0.001s  pred   0.5244s  E_fit     0.02J  dRAM     0.3MB  F1 0.8736
+  LR   fit    0.981s  pred   0.0025s  E_fit    13.70J  dRAM     3.3MB  F1 0.9500
+  RF   fit    6.082s  pred   0.0345s  E_fit    85.04J  dRAM    18.2MB  F1 0.9217
+  HGB  fit   20.748s  pred   0.0960s  E_fit   289.68J  dRAM    71.1MB  F1 0.9297
+[run] block 25/60  exp=scaling n=2599 rep=2 threads=1  (elapsed 21.6 min)
+  RF   fit    2.569s  pred   0.0316s  E_fit    35.91J  dRAM    13.4MB  F1 0.9241
+  SVM  fit    0.378s  pred   1.1235s  E_fit     5.28J  dRAM    18.7MB  F1 0.9449
+  HGB  fit   16.026s  pred   0.1021s  E_fit   223.23J  dRAM    45.2MB  F1 0.9287
+  DT   fit    1.006s  pred   0.0015s  E_fit    14.04J  dRAM     5.8MB  F1 0.8295
+  KNN  fit    0.001s  pred   0.2624s  E_fit     0.01J  dRAM     0.1MB  F1 0.8577
+  LR   fit    0.390s  pred   0.0025s  E_fit     5.45J  dRAM     1.7MB  F1 0.9460
+[run] block 26/60  exp=scaling n=5199 rep=3 threads=1  (elapsed 22.2 min)
+  SVM  fit    1.029s  pred   1.6387s  E_fit    14.03J  dRAM    35.4MB  F1 0.9453
+  RF   fit    7.270s  pred   0.0351s  E_fit   101.63J  dRAM    18.6MB  F1 0.9234
+  HGB  fit   20.073s  pred   0.1028s  E_fit   280.28J  dRAM    63.6MB  F1 0.9338
+  DT   fit    2.676s  pred   0.0015s  E_fit    37.50J  dRAM    18.2MB  F1 0.8243
+  KNN  fit    0.002s  pred   0.5417s  E_fit     0.02J  dRAM     0.3MB  F1 0.8693
+  LR   fit    0.827s  pred   0.0024s  E_fit    11.56J  dRAM     2.0MB  F1 0.9530
+[run] block 27/60  exp=scaling n=460 rep=4 threads=1  (elapsed 23.1 min)
+  LR   fit    0.044s  pred   0.0024s  E_fit     0.61J  dRAM     5.8MB  F1 0.9040
+  KNN  fit    0.001s  pred   0.0568s  E_fit     0.01J  dRAM     0.1MB  F1 0.7864
+  DT   fit    0.092s  pred   0.0014s  E_fit     1.27J  dRAM     1.0MB  F1 0.7821
+  RF   fit    0.368s  pred   0.0224s  E_fit     5.16J  dRAM     1.9MB  F1 0.8797
+  HGB  fit    6.255s  pred   0.1055s  E_fit    87.20J  dRAM    18.5MB  F1 0.9031
+  SVM  fit    0.020s  pred   0.2741s  E_fit     0.28J  dRAM     2.1MB  F1 0.8934
+[run] block 28/60  exp=scaling n=2599 rep=0 threads=1  (elapsed 23.5 min)
+  RF   fit    2.558s  pred   0.0318s  E_fit    35.79J  dRAM    13.3MB  F1 0.9233
+  DT   fit    1.044s  pred   0.0015s  E_fit    13.99J  dRAM     5.8MB  F1 0.8420
+  LR   fit    0.419s  pred   0.0024s  E_fit     5.86J  dRAM     1.7MB  F1 0.9476
+  KNN  fit    0.001s  pred   0.2652s  E_fit     0.01J  dRAM     0.1MB  F1 0.8515
+  SVM  fit    0.361s  pred   1.1001s  E_fit     5.05J  dRAM    18.7MB  F1 0.9468
+  HGB  fit   15.397s  pred   0.1060s  E_fit   214.87J  dRAM    47.9MB  F1 0.9327
+[run] block 29/60  exp=scaling n=919 rep=3 threads=1  (elapsed 24.1 min)
+  LR   fit    0.111s  pred   0.0024s  E_fit     1.55J  dRAM     7.6MB  F1 0.9125
+  KNN  fit    0.001s  pred   0.0974s  E_fit     0.01J  dRAM     0.2MB  F1 0.8026
+  HGB  fit   10.552s  pred   0.1178s  E_fit   147.29J  dRAM    32.7MB  F1 0.9325
+  RF   fit    0.755s  pred   0.0280s  E_fit    10.57J  dRAM     3.4MB  F1 0.9036
+  DT   fit    0.248s  pred   0.0015s  E_fit     3.47J  dRAM     2.0MB  F1 0.8079
+  SVM  fit    0.059s  pred   0.5167s  E_fit     0.82J  dRAM     4.2MB  F1 0.9219
+[run] block 30/60  exp=scaling n=460 rep=1 threads=1  (elapsed 24.7 min)
+  SVM  fit    0.021s  pred   0.2823s  E_fit     0.29J  dRAM     8.0MB  F1 0.8837
+  DT   fit    0.092s  pred   0.0014s  E_fit     1.27J  dRAM     1.0MB  F1 0.8054
+  RF   fit    0.353s  pred   0.0232s  E_fit     4.93J  dRAM     2.0MB  F1 0.8924
+  KNN  fit    0.000s  pred   0.0510s  E_fit     0.01J  dRAM     0.0MB  F1 0.8252
+  HGB  fit    5.709s  pred   0.1003s  E_fit    79.84J  dRAM    21.2MB  F1 0.8863
+  LR   fit    0.049s  pred   0.0025s  E_fit     0.67J  dRAM     1.4MB  F1 0.9068
+[run] block 31/60  exp=scaling n=1300 rep=1 threads=1  (elapsed 25.1 min)
+  KNN  fit    0.001s  pred   0.1352s  E_fit     0.01J  dRAM     4.3MB  F1 0.8303
+  SVM  fit    0.103s  pred   0.6223s  E_fit     1.40J  dRAM     9.1MB  F1 0.9265
+  RF   fit    1.103s  pred   0.0342s  E_fit    15.49J  dRAM     5.1MB  F1 0.9090
+  HGB  fit   12.270s  pred   0.1124s  E_fit   171.22J  dRAM    33.5MB  F1 0.9300
+  LR   fit    0.140s  pred   0.0025s  E_fit     1.97J  dRAM     1.6MB  F1 0.9228
+  DT   fit    0.399s  pred   0.0014s  E_fit     5.59J  dRAM     2.9MB  F1 0.8233
+[run] block 32/60  exp=scaling n=1300 rep=3 threads=1  (elapsed 25.6 min)
+  DT   fit    0.443s  pred   0.0014s  E_fit     6.19J  dRAM     8.4MB  F1 0.8152
+  SVM  fit    0.110s  pred   0.6774s  E_fit     1.54J  dRAM     9.3MB  F1 0.9258
+  KNN  fit    0.001s  pred   0.1331s  E_fit     0.01J  dRAM     0.1MB  F1 0.8127
+  HGB  fit   11.812s  pred   0.1167s  E_fit   165.00J  dRAM    33.4MB  F1 0.9247
+  LR   fit    0.181s  pred   0.0024s  E_fit     2.53J  dRAM     1.6MB  F1 0.9178
+  RF   fit    1.100s  pred   0.0288s  E_fit    15.43J  dRAM     5.0MB  F1 0.9117
+[run] block 33/60  exp=scaling n=1300 rep=2 threads=1  (elapsed 26.2 min)
+  RF   fit    1.202s  pred   0.0283s  E_fit    16.83J  dRAM     9.7MB  F1 0.9066
+  DT   fit    0.419s  pred   0.0015s  E_fit     5.87J  dRAM     2.9MB  F1 0.8347
+  HGB  fit   11.478s  pred   0.1118s  E_fit   160.32J  dRAM    30.5MB  F1 0.9264
+  LR   fit    0.148s  pred   0.0025s  E_fit     2.00J  dRAM     1.5MB  F1 0.9430
+  KNN  fit    0.001s  pred   0.1378s  E_fit     0.01J  dRAM     0.1MB  F1 0.8219
+  SVM  fit    0.114s  pred   0.6381s  E_fit     1.55J  dRAM     6.1MB  F1 0.9331
+[run] block 34/60  exp=scaling n=650 rep=0 threads=1  (elapsed 26.7 min)
+  SVM  fit    0.034s  pred   0.3957s  E_fit     0.47J  dRAM     9.5MB  F1 0.9157
+  LR   fit    0.089s  pred   0.0024s  E_fit     1.24J  dRAM     1.5MB  F1 0.9287
+  RF   fit    0.500s  pred   0.0241s  E_fit     7.01J  dRAM     2.7MB  F1 0.9069
+  HGB  fit    8.073s  pred   0.1083s  E_fit   112.81J  dRAM    24.7MB  F1 0.9265
+  DT   fit    0.141s  pred   0.0014s  E_fit     1.98J  dRAM     1.4MB  F1 0.8038
+  KNN  fit    0.001s  pred   0.0695s  E_fit     0.01J  dRAM     0.0MB  F1 0.8277
+[run] block 35/60  exp=scaling n=1838 rep=3 threads=1  (elapsed 27.2 min)
+  RF   fit    1.717s  pred   0.0302s  E_fit    24.08J  dRAM    11.8MB  F1 0.9110
+  LR   fit    0.238s  pred   0.0025s  E_fit     3.33J  dRAM     3.2MB  F1 0.9266
+  DT   fit    0.723s  pred   0.0015s  E_fit    10.15J  dRAM     4.1MB  F1 0.8572
+  KNN  fit    0.001s  pred   0.1939s  E_fit     0.01J  dRAM     0.1MB  F1 0.8207
+  HGB  fit   13.615s  pred   0.1072s  E_fit   190.13J  dRAM    39.1MB  F1 0.9241
+  SVM  fit    0.212s  pred   0.7582s  E_fit     2.97J  dRAM     9.0MB  F1 0.9297
+[run] block 36/60  exp=scaling n=919 rep=1 threads=1  (elapsed 27.8 min)
+  KNN  fit    0.001s  pred   0.0960s  E_fit     0.01J  dRAM     4.3MB  F1 0.8324
+  RF   fit    0.701s  pred   0.0253s  E_fit     9.85J  dRAM     3.5MB  F1 0.9071
+  SVM  fit    0.056s  pred   0.4964s  E_fit     0.78J  dRAM     4.3MB  F1 0.9215
+  DT   fit    0.248s  pred   0.0014s  E_fit     3.47J  dRAM     2.0MB  F1 0.8438
+  HGB  fit   10.380s  pred   0.1106s  E_fit   145.02J  dRAM    28.2MB  F1 0.9217
+  LR   fit    0.098s  pred   0.0024s  E_fit     1.38J  dRAM     1.5MB  F1 0.9162
+[run] block 37/60  exp=scaling n=650 rep=3 threads=1  (elapsed 28.3 min)
+  SVM  fit    0.035s  pred   0.3689s  E_fit     0.48J  dRAM     9.4MB  F1 0.9084
+  DT   fit    0.143s  pred   0.0014s  E_fit     2.00J  dRAM     1.4MB  F1 0.8051
+  LR   fit    0.085s  pred   0.0024s  E_fit     1.17J  dRAM     1.5MB  F1 0.9111
+  KNN  fit    0.001s  pred   0.0688s  E_fit     0.01J  dRAM     0.0MB  F1 0.7881
+  RF   fit    0.480s  pred   0.0241s  E_fit     6.75J  dRAM     2.8MB  F1 0.9169
+  HGB  fit    7.790s  pred   0.1104s  E_fit   108.86J  dRAM    27.0MB  F1 0.9218
+[run] block 38/60  exp=scaling n=919 rep=2 threads=1  (elapsed 28.8 min)
+  LR   fit    0.086s  pred   0.0024s  E_fit     1.17J  dRAM     5.7MB  F1 0.9327
+  KNN  fit    0.001s  pred   0.0967s  E_fit     0.01J  dRAM     0.1MB  F1 0.7902
+  DT   fit    0.219s  pred   0.0014s  E_fit     3.06J  dRAM     2.0MB  F1 0.8346
+  RF   fit    0.715s  pred   0.0248s  E_fit    10.01J  dRAM     3.5MB  F1 0.9061
+  SVM  fit    0.057s  pred   0.4885s  E_fit     0.78J  dRAM     4.3MB  F1 0.9133
+  HGB  fit   10.232s  pred   0.1134s  E_fit   142.85J  dRAM    28.0MB  F1 0.9107
+[run] block 39/60  exp=scaling n=5199 rep=0 threads=1  (elapsed 29.3 min)
+  DT   fit    2.639s  pred   0.0015s  E_fit    36.97J  dRAM    15.9MB  F1 0.8168
+  SVM  fit    1.034s  pred   1.6627s  E_fit    14.03J  dRAM    28.9MB  F1 0.9520
+  RF   fit    6.912s  pred   0.0336s  E_fit    96.76J  dRAM    17.7MB  F1 0.9206
+  LR   fit    0.744s  pred   0.0024s  E_fit    10.42J  dRAM     2.0MB  F1 0.9529
+  KNN  fit    0.001s  pred   0.5196s  E_fit     0.02J  dRAM     0.3MB  F1 0.8705
+  HGB  fit   19.019s  pred   0.0953s  E_fit   265.44J  dRAM    62.9MB  F1 0.9292
+[run] block 40/60  exp=scaling n=919 rep=0 threads=1  (elapsed 30.1 min)
+  DT   fit    0.248s  pred   0.0014s  E_fit     3.48J  dRAM     6.8MB  F1 0.8172
+  LR   fit    0.104s  pred   0.0025s  E_fit     1.40J  dRAM     1.5MB  F1 0.9373
+  HGB  fit   10.213s  pred   0.1111s  E_fit   142.57J  dRAM    30.0MB  F1 0.9221
+  RF   fit    0.713s  pred   0.0259s  E_fit    10.00J  dRAM     3.4MB  F1 0.8996
+  SVM  fit    0.056s  pred   0.4825s  E_fit     0.78J  dRAM     6.9MB  F1 0.9221
+  KNN  fit    0.001s  pred   0.0956s  E_fit     0.01J  dRAM     0.0MB  F1 0.8178
+[run] block 41/60  exp=scaling n=1300 rep=0 threads=1  (elapsed 30.6 min)
+  HGB  fit   11.559s  pred   0.1058s  E_fit   161.47J  dRAM    39.6MB  F1 0.9271
+  SVM  fit    0.103s  pred   0.6360s  E_fit     1.40J  dRAM     9.6MB  F1 0.9382
+  RF   fit    1.067s  pred   0.0282s  E_fit    14.99J  dRAM     5.0MB  F1 0.9078
+  KNN  fit    0.001s  pred   0.1353s  E_fit     0.01J  dRAM     0.1MB  F1 0.8371
+  LR   fit    0.148s  pred   0.0024s  E_fit     2.01J  dRAM     1.6MB  F1 0.9358
+  DT   fit    0.359s  pred   0.0014s  E_fit     5.04J  dRAM     2.9MB  F1 0.8000
+[run] block 42/60  exp=scaling n=1838 rep=1 threads=1  (elapsed 31.2 min)
+  SVM  fit    0.202s  pred   0.8183s  E_fit     2.80J  dRAM    17.4MB  F1 0.9272
+  RF   fit    1.601s  pred   0.0292s  E_fit    22.44J  dRAM     6.6MB  F1 0.9054
+  LR   fit    0.220s  pred   0.0025s  E_fit     3.07J  dRAM     1.6MB  F1 0.9291
+  KNN  fit    0.001s  pred   0.1881s  E_fit     0.01J  dRAM     0.1MB  F1 0.8494
+  DT   fit    0.706s  pred   0.0015s  E_fit     9.92J  dRAM     4.1MB  F1 0.8421
+  HGB  fit   13.142s  pred   0.1040s  E_fit   183.59J  dRAM    39.3MB  F1 0.9349
+[run] block 43/60  exp=scaling n=2599 rep=4 threads=1  (elapsed 31.8 min)
+  KNN  fit    0.001s  pred   0.2674s  E_fit     0.01J  dRAM     4.3MB  F1 0.8459
+  HGB  fit   14.486s  pred   0.1023s  E_fit   202.44J  dRAM    56.2MB  F1 0.9424
+  RF   fit    2.530s  pred   0.0314s  E_fit    35.38J  dRAM     8.8MB  F1 0.9247
+  LR   fit    0.310s  pred   0.0025s  E_fit     4.35J  dRAM     1.7MB  F1 0.9449
+  SVM  fit    0.349s  pred   1.0698s  E_fit     4.67J  dRAM    18.4MB  F1 0.9437
+  DT   fit    1.087s  pred   0.0015s  E_fit    15.20J  dRAM     5.8MB  F1 0.8365
+[run] block 44/60  exp=scaling n=3676 rep=4 threads=1  (elapsed 32.4 min)
+  LR   fit    0.546s  pred   0.0025s  E_fit     7.63J  dRAM     6.1MB  F1 0.9484
+  RF   fit    3.906s  pred   0.0333s  E_fit    54.65J  dRAM    12.9MB  F1 0.9246
+  KNN  fit    0.001s  pred   0.3721s  E_fit     0.02J  dRAM     0.2MB  F1 0.8538
+  SVM  fit    0.609s  pred   1.2372s  E_fit     8.53J  dRAM    26.9MB  F1 0.9480
+  HGB  fit   16.470s  pred   0.0982s  E_fit   229.99J  dRAM    54.9MB  F1 0.9339
+  DT   fit    1.844s  pred   0.0015s  E_fit    25.77J  dRAM     8.2MB  F1 0.8394
+[run] block 45/60  exp=scaling n=3676 rep=3 threads=1  (elapsed 33.1 min)
+  KNN  fit    0.001s  pred   0.3748s  E_fit     0.02J  dRAM     4.4MB  F1 0.8581
+  LR   fit    0.550s  pred   0.0025s  E_fit     7.68J  dRAM     1.8MB  F1 0.9473
+  DT   fit    1.634s  pred   0.0015s  E_fit    22.86J  dRAM     8.1MB  F1 0.8467
+  SVM  fit    0.628s  pred   1.2581s  E_fit     8.79J  dRAM    17.5MB  F1 0.9394
+  RF   fit    4.016s  pred   0.0339s  E_fit    55.92J  dRAM    12.9MB  F1 0.9210
+  HGB  fit   16.639s  pred   0.0976s  E_fit   232.45J  dRAM    57.1MB  F1 0.9325
+[run] block 46/60  exp=scaling n=650 rep=4 threads=1  (elapsed 33.8 min)
+  LR   fit    0.067s  pred   0.0024s  E_fit     0.93J  dRAM     5.8MB  F1 0.9175
+  HGB  fit    8.109s  pred   0.1134s  E_fit   113.16J  dRAM    21.9MB  F1 0.9213
+  KNN  fit    0.001s  pred   0.0712s  E_fit     0.01J  dRAM     0.0MB  F1 0.8127
+  SVM  fit    0.034s  pred   0.3984s  E_fit     0.47J  dRAM     3.0MB  F1 0.9074
+  DT   fit    0.162s  pred   0.0014s  E_fit     2.27J  dRAM     1.4MB  F1 0.8121
+  RF   fit    0.510s  pred   0.0267s  E_fit     7.02J  dRAM     2.5MB  F1 0.8937
+[run] block 47/60  exp=scaling n=460 rep=3 threads=1  (elapsed 34.2 min)
+  HGB  fit    5.694s  pred   0.1097s  E_fit    79.54J  dRAM    25.0MB  F1 0.9092
+  KNN  fit    0.001s  pred   0.0514s  E_fit     0.01J  dRAM     0.0MB  F1 0.7626
+  LR   fit    0.059s  pred   0.0024s  E_fit     0.82J  dRAM     1.4MB  F1 0.9045
+  SVM  fit    0.021s  pred   0.2877s  E_fit     0.30J  dRAM     2.1MB  F1 0.8801
+  DT   fit    0.100s  pred   0.0014s  E_fit     1.40J  dRAM     1.0MB  F1 0.7786
+  RF   fit    0.360s  pred   0.0233s  E_fit     5.04J  dRAM     1.9MB  F1 0.8970
+[run] block 48/60  exp=scaling n=460 rep=2 threads=1  (elapsed 34.7 min)
+  SVM  fit    0.021s  pred   0.2851s  E_fit     0.29J  dRAM     6.5MB  F1 0.8751
+  DT   fit    0.098s  pred   0.0014s  E_fit     1.37J  dRAM     1.0MB  F1 0.8091
+  LR   fit    0.051s  pred   0.0027s  E_fit     0.70J  dRAM     1.4MB  F1 0.9044
+  RF   fit    0.364s  pred   0.0226s  E_fit     5.09J  dRAM     2.1MB  F1 0.9004
+  KNN  fit    0.001s  pred   0.0508s  E_fit     0.01J  dRAM     0.0MB  F1 0.7648
+  HGB  fit    5.544s  pred   0.1026s  E_fit    77.48J  dRAM    18.6MB  F1 0.8950
+[run] block 49/60  exp=scaling n=1300 rep=4 threads=1  (elapsed 35.1 min)
+  HGB  fit   11.577s  pred   0.1047s  E_fit   161.77J  dRAM    39.6MB  F1 0.9371
+  DT   fit    0.379s  pred   0.0014s  E_fit     5.31J  dRAM     2.9MB  F1 0.8244
+  LR   fit    0.141s  pred   0.0024s  E_fit     1.97J  dRAM     1.6MB  F1 0.9295
+  RF   fit    1.126s  pred   0.0284s  E_fit    15.80J  dRAM     5.0MB  F1 0.9091
+  KNN  fit    0.001s  pred   0.1342s  E_fit     0.01J  dRAM     0.1MB  F1 0.8288
+  SVM  fit    0.108s  pred   0.6410s  E_fit     1.51J  dRAM     6.1MB  F1 0.9338
+[run] block 50/60  exp=scaling n=460 rep=0 threads=1  (elapsed 35.6 min)
+  HGB  fit    5.816s  pred   0.1033s  E_fit    81.25J  dRAM    22.7MB  F1 0.9153
+  SVM  fit    0.021s  pred   0.2949s  E_fit     0.29J  dRAM     2.1MB  F1 0.8947
+  DT   fit    0.100s  pred   0.0014s  E_fit     1.40J  dRAM     1.0MB  F1 0.8152
+  LR   fit    0.064s  pred   0.0025s  E_fit     0.88J  dRAM     1.4MB  F1 0.9179
+  RF   fit    0.349s  pred   0.0230s  E_fit     4.68J  dRAM     1.8MB  F1 0.8946
+  KNN  fit    0.001s  pred   0.0512s  E_fit     0.01J  dRAM     0.0MB  F1 0.8145
+[run] block 51/60  exp=scaling n=5199 rep=4 threads=1  (elapsed 36.0 min)
+  SVM  fit    1.012s  pred   1.6166s  E_fit    14.00J  dRAM    35.4MB  F1 0.9485
+  DT   fit    2.922s  pred   0.0015s  E_fit    40.91J  dRAM    11.5MB  F1 0.8560
+  RF   fit    6.109s  pred   0.0348s  E_fit    85.40J  dRAM    17.2MB  F1 0.9278
+  LR   fit    0.840s  pred   0.0025s  E_fit    11.77J  dRAM     2.0MB  F1 0.9496
+  KNN  fit    0.001s  pred   0.5232s  E_fit     0.02J  dRAM     0.3MB  F1 0.8711
+  HGB  fit   19.371s  pred   0.0978s  E_fit   270.47J  dRAM    73.9MB  F1 0.9346
+[run] block 52/60  exp=scaling n=2599 rep=3 threads=1  (elapsed 36.8 min)
+  SVM  fit    0.372s  pred   1.0302s  E_fit     5.21J  dRAM    22.0MB  F1 0.9337
+  KNN  fit    0.001s  pred   0.2634s  E_fit     0.01J  dRAM     0.1MB  F1 0.8392
+  LR   fit    0.401s  pred   0.0024s  E_fit     5.61J  dRAM     1.7MB  F1 0.9384
+  DT   fit    0.903s  pred   0.0015s  E_fit    12.67J  dRAM     5.7MB  F1 0.8513
+  RF   fit    2.539s  pred   0.0309s  E_fit    35.55J  dRAM     9.6MB  F1 0.9104
+  HGB  fit   14.710s  pred   0.1074s  E_fit   205.46J  dRAM    53.4MB  F1 0.9305
+[run] block 53/60  exp=scaling n=3676 rep=1 threads=1  (elapsed 37.5 min)
+  SVM  fit    0.615s  pred   1.2629s  E_fit     8.59J  dRAM    23.0MB  F1 0.9372
+  DT   fit    1.621s  pred   0.0015s  E_fit    22.72J  dRAM     8.1MB  F1 0.8100
+  KNN  fit    0.001s  pred   0.3763s  E_fit     0.02J  dRAM     0.2MB  F1 0.8600
+  RF   fit    4.108s  pred   0.0322s  E_fit    57.45J  dRAM    12.9MB  F1 0.9219
+  HGB  fit   16.688s  pred   0.0979s  E_fit   233.22J  dRAM    59.8MB  F1 0.9306
+  LR   fit    0.574s  pred   0.0025s  E_fit     8.02J  dRAM     1.8MB  F1 0.9457
+[run] block 54/60  exp=scaling n=2599 rep=1 threads=1  (elapsed 38.2 min)
+  HGB  fit   15.158s  pred   0.1162s  E_fit   211.78J  dRAM    54.9MB  F1 0.9387
+  RF   fit    2.584s  pred   0.0318s  E_fit    36.15J  dRAM     8.9MB  F1 0.9217
+  SVM  fit    0.365s  pred   1.0251s  E_fit     5.11J  dRAM    18.6MB  F1 0.9273
+  LR   fit    0.403s  pred   0.0024s  E_fit     5.64J  dRAM     1.7MB  F1 0.9370
+  DT   fit    1.073s  pred   0.0015s  E_fit    15.08J  dRAM     5.8MB  F1 0.8543
+  KNN  fit    0.001s  pred   0.2643s  E_fit     0.01J  dRAM     0.2MB  F1 0.8501
+[run] block 55/60  exp=scaling n=919 rep=4 threads=1  (elapsed 38.8 min)
+  RF   fit    0.714s  pred   0.0260s  E_fit     9.99J  dRAM     8.0MB  F1 0.8951
+  HGB  fit   10.427s  pred   0.1159s  E_fit   145.64J  dRAM    30.7MB  F1 0.9238
+  LR   fit    0.095s  pred   0.0025s  E_fit     1.28J  dRAM     1.5MB  F1 0.9285
+  DT   fit    0.240s  pred   0.0015s  E_fit     3.37J  dRAM     2.0MB  F1 0.8075
+  SVM  fit    0.057s  pred   0.4840s  E_fit     0.78J  dRAM     4.2MB  F1 0.9167
+  KNN  fit    0.001s  pred   0.0979s  E_fit     0.01J  dRAM     0.0MB  F1 0.8172
+[run] block 56/60  exp=scaling n=650 rep=1 threads=1  (elapsed 39.3 min)
+  DT   fit    0.152s  pred   0.0014s  E_fit     2.13J  dRAM     5.9MB  F1 0.8153
+  SVM  fit    0.034s  pred   0.3800s  E_fit     0.47J  dRAM     3.1MB  F1 0.9092
+  KNN  fit    0.001s  pred   0.0707s  E_fit     0.01J  dRAM     0.0MB  F1 0.8307
+  HGB  fit    8.114s  pred   0.1113s  E_fit   113.37J  dRAM    24.6MB  F1 0.9062
+  LR   fit    0.068s  pred   0.0027s  E_fit     0.94J  dRAM     1.5MB  F1 0.9104
+  RF   fit    0.540s  pred   0.0244s  E_fit     7.50J  dRAM     2.5MB  F1 0.8926
+[run] block 57/60  exp=scaling n=5199 rep=2 threads=1  (elapsed 39.8 min)
+  SVM  fit    1.079s  pred   1.8233s  E_fit    15.26J  dRAM    35.6MB  F1 0.9480
+  RF   fit    6.410s  pred   0.0375s  E_fit    89.41J  dRAM    17.3MB  F1 0.9213
+  KNN  fit    0.002s  pred   0.6163s  E_fit     0.02J  dRAM     0.3MB  F1 0.8695
+  HGB  fit   21.469s  pred   0.1042s  E_fit   298.95J  dRAM    68.9MB  F1 0.9314
+  DT   fit    2.495s  pred   0.0016s  E_fit    34.77J  dRAM    11.6MB  F1 0.8442
+  LR   fit    0.912s  pred   0.0026s  E_fit    12.77J  dRAM     3.7MB  F1 0.9497
+[run] block 58/60  exp=scaling n=3676 rep=2 threads=1  (elapsed 40.7 min)
+  LR   fit    0.715s  pred   0.0029s  E_fit     9.97J  dRAM     6.1MB  F1 0.9473
+  HGB  fit   18.768s  pred   0.1151s  E_fit   261.11J  dRAM    61.3MB  F1 0.9341
+  RF   fit    4.291s  pred   0.0353s  E_fit    59.80J  dRAM    12.7MB  F1 0.9136
+  SVM  fit    0.668s  pred   1.5398s  E_fit     9.34J  dRAM    24.7MB  F1 0.9483
+  KNN  fit    0.001s  pred   0.3701s  E_fit     0.02J  dRAM     0.2MB  F1 0.8572
+  DT   fit    1.867s  pred   0.0019s  E_fit    25.97J  dRAM     8.1MB  F1 0.8221
+[run] block 59/60  exp=scaling n=1838 rep=0 threads=1  (elapsed 41.4 min)
+  KNN  fit    0.001s  pred   0.2003s  E_fit     0.01J  dRAM     4.4MB  F1 0.8368
+  SVM  fit    0.221s  pred   0.9516s  E_fit     3.09J  dRAM    13.0MB  F1 0.9440
+  LR   fit    0.224s  pred   0.0025s  E_fit     3.11J  dRAM     3.3MB  F1 0.9416
+  RF   fit    1.826s  pred   0.0346s  E_fit    25.40J  dRAM     6.8MB  F1 0.9179
+  DT   fit    0.710s  pred   0.0017s  E_fit     9.91J  dRAM     4.1MB  F1 0.8079
+  HGB  fit   15.123s  pred   0.1329s  E_fit   210.50J  dRAM    36.6MB  F1 0.9329
+[run] block 60/60  exp=scaling n=650 rep=2 threads=1  (elapsed 42.1 min)
+  KNN  fit    0.001s  pred   0.0822s  E_fit     0.01J  dRAM     4.5MB  F1 0.7800
+  HGB  fit    8.929s  pred   0.1263s  E_fit   124.06J  dRAM    24.3MB  F1 0.9151
+  SVM  fit    0.041s  pred   0.4214s  E_fit     0.56J  dRAM     3.0MB  F1 0.8942
+  DT   fit    0.202s  pred   0.0015s  E_fit     2.80J  dRAM     1.4MB  F1 0.8537
+  RF   fit    0.558s  pred   0.0408s  E_fit     7.78J  dRAM     2.6MB  F1 0.9019
+  LR   fit    0.079s  pred   0.0027s  E_fit     1.07J  dRAM     1.5MB  F1 0.9229
+[run] finished in 42.6 min. Raw results in results/raw
+[run] next: python analyze_results.py

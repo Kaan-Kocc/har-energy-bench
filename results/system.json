@@ -1,0 +1,49 @@
+{
+  "cpu_model": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+  "physical_cores": 2,
+  "logical_cpus": 2,
+  "cpu_freq_MHz": 0.0,
+  "ram_total_GB": 7.84,
+  "os": "Linux 6.18.44-fc-v1422",
+  "os_pretty": "Ubuntu 24.04.5 LTS",
+  "hypervisor": "KVM",
+  "gpu": "none (CPU-only experiments)",
+  "rapl_available": false,
+  "python": "3.13.18",
+  "env_threads": {
+    "OPENBLAS_L2_SIZE": "2048",
+    "OPENBLAS_NUM_THREADS": "1",
+    "OPENBLAS_CORETYPE": "Haswell"
+  },
+  "packages": {
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "sklearn": "1.9.1",
+    "pandas": "3.0.5",
+    "matplotlib": "3.11.2",
+    "psutil": "7.2.2",
+    "codecarbon": "3.3.3",
+    "threadpoolctl": "3.7.0",
+    "joblib": "1.6.0"
+  },
+  "thread_pools": [
+    {
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "version": "0.3.31.dev",
+      "architecture": "Haswell"
+    },
+    {
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "version": "0.3.34.106.0",
+      "architecture": "Haswell"
+    },
+    {
+      "internal_api": "openmp",
+      "num_threads": 2,
+      "version": null,
+      "architecture": null
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+data/
+results/raw_quick/
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.log
+paper/*.out
+paper/*.fdb_latexmk
+paper/*.fls
+paper/*.synctex.gz
+emissions.csv
+.codecarbon.config

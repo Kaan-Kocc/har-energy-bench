@@ -1,0 +1,28 @@
+% Measurement pipeline of one experimental block (TikZ, single column)
+\begin{tikzpicture}[
+  font=\scriptsize,
+  box/.style={draw=black!55, rounded corners=2pt, fill=#1, align=left,
+              text width=4.55cm, inner sep=3pt, minimum height=0.55cm},
+  box/.default={black!3},
+  side/.style={draw=black!55, rounded corners=2pt, fill=blue!6, align=left,
+               text width=3.05cm, inner sep=3pt},
+  arr/.style={-{Stealth[length=4pt]}, black!65, line width=0.5pt},
+  node distance=2.2mm
+]
+\node[box] (data) {\textbf{UCI HAR}: 7{,}352 train / 2{,}947 test windows (disjoint subjects), $d{=}561$, $K{=}6$; cached, SHA-256 verified};
+\node[box, below=of data] (block) {\textbf{Block} $(E, n, r, \text{threads})$ in a fresh process: thread limits set; stratified subsample of $n$ windows (seed $r$); standard scaling \emph{(not timed)}};
+\node[box=green!6, below=of block] (models) {\textbf{6 models, random order}: untimed warm-up $\rightarrow$ \textbf{fit} on $n$ windows $\rightarrow$ \textbf{predict} 2{,}947 windows (both measured)};
+\node[box, below=of models] (metrics) {\textbf{Outside the window}: accuracy, macro P/R/F1, ROC-AUC, serialised model size};
+\node[box, below=of metrics] (ana) {\textbf{Analysis}: mean $\pm$ SD, Friedman + Wilcoxon--Holm, log--log exponents $b$, Pareto front};
+\node[side, right=2.5mm of models] (win) {\textbf{Measured window}\\
+$T$: \texttt{perf\_counter}\\
+$C$, $u{=}C/T$: \texttt{psutil}\\
+peak RAM: VmHWM reset/read\\
+$E_\mathrm{CPU}$, $E_\mathrm{RAM}$, CO$_2$e: CodeCarbon\\
+if $T<1$\,s: repeat, divide};
+\draw[arr] (data) -- (block);
+\draw[arr] (block) -- (models);
+\draw[arr] (models) -- (metrics);
+\draw[arr] (metrics) -- (ana);
+\draw[black!55, line width=0.5pt] (models.east) -- (win.west);
+\end{tikzpicture}

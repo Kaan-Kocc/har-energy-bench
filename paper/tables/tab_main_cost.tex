@@ -1,0 +1,14 @@
+\begin{tabular}{lrrrrrrrr}
+\toprule
+ & \multicolumn{2}{c}{Time} & \multicolumn{3}{c}{Space (MB)} & \multicolumn{3}{c}{Energy} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-6}\cmidrule(lr){7-9}
+Model & Train (s) & Infer. ($\mu$s/w) & Train $\Delta$RAM & Infer. $\Delta$RAM & Model & Train (J) & Infer. ($\mu$J/w) & $\bar{P}_{\mathrm{train}}$ (W) \\
+\midrule
+LR & 1.37$\pm$0.10 & 0.904$\pm$0.048 & 3.4$\pm$1.8 & 0.38$\pm$0.01 & 0.0264 & 19.1$\pm$1.5 & 12.6$\pm$0.6 & 14.0$\pm$0.0 \\
+KNN & 0.0024$\pm$0.0007 & 286$\pm$52 & 0.81$\pm$1.38 & 1.6$\pm$0.3 & 31.5 & 0.0330$\pm$0.0099 & 3989$\pm$699 & 14.0$\pm$0.1 \\
+SVM & 1.78$\pm$0.09 & 767$\pm$124 & 42$\pm$7 & 0.21$\pm$0.02 & 10.1 & 24.9$\pm$1.2 & 10689$\pm$1744 & 14.0$\pm$0.0 \\
+DT & 4.18$\pm$0.35 & 0.540$\pm$0.057 & 18$\pm$2 & 6.9$\pm$0.7 & 0.0358 & 58.2$\pm$4.8 & 7.56$\pm$0.80 & 13.9$\pm$0.0 \\
+RF & 9.98$\pm$0.82 & 13.4$\pm$1.7 & 24$\pm$2 & 7.0$\pm$0.6 & 5.70 & 139$\pm$11 & 184$\pm$23 & 14.0$\pm$0.0 \\
+HGB & 27.1$\pm$3.5 & 44.9$\pm$10.9 & 81$\pm$2 & 0.42$\pm$0.06 & 2.61 & 378$\pm$48 & 622$\pm$150 & 13.9$\pm$0.0 \\
+\bottomrule
+\end{tabular}

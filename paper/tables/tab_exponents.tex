@@ -1,0 +1,14 @@
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+ & \multicolumn{2}{c}{Training time} & \multicolumn{2}{c}{Inference time} & \multicolumn{2}{c}{Model size} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Model & Th. & Measured & Th. & Measured & Th. & Measured \\
+\midrule
+LR & $1{+}b_I$ & 1.29$\pm$0.08 & 0 & 0.05$\pm$0.04 & 0 & 0.00 \\
+KNN & 0--1 & 0.81$\pm$0.15 & 1 & 1.11$\pm$0.09 & 1 & 1.00$\pm$0.00 \\
+SVM & $1{+}b_{SV}$ & 1.55$\pm$0.03 & $b_{SV}$ & 0.72$\pm$0.10 & $b_{SV}$ & 0.61$\pm$0.01 \\
+DT & $1{+}\epsilon{+}b_D$ & 1.38$\pm$0.07 & $b_D$ & 0.05$\pm$0.07 & $\le$1 & 0.54$\pm$0.05 \\
+RF & $1{+}\epsilon{+}b_D$ & 1.32$\pm$0.04 & $b_D$ & 0.19$\pm$0.07 & $\le$1 & 0.69$\pm$0.01 \\
+HGB & $<$1 & 0.52$\pm$0.09 & 0 & 0.18$\pm$0.16 & 0 & 0.04$\pm$0.00 \\
+\bottomrule
+\end{tabular}
